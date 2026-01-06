@@ -1,12 +1,10 @@
-import AppLogo from '../assets/quiz-logo.png'
+import logoImg from '../assets/quiz-logo.png';
 
-const Header = () => {
-    return (
-        <header>
-            <img src={AppLogo} alt='App Logo' />
-            <h1>Quiz App</h1>
-        </header>
-    )
+export default function Header() {
+  return (
+    <header>
+      <img src={logoImg} alt="Quiz logo" />
+      <h1>ReactQuiz</h1>
+    </header>
+  );
 }
-
-export default Header
