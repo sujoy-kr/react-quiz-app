@@ -4,14 +4,12 @@ const Timer = ({ timeout, onTimeout }) => {
     const [remainingTime, setRemainingTime] = useState(timeout)
 
     useEffect(() => {
-        console.log('timer set')
         const timer = setTimeout(onTimeout, timeout)
 
         return () => clearTimeout(timer)
     }, [timeout, onTimeout])
 
     useEffect(() => {
-        console.log('interval set')
         const interval = setInterval(() => {
             setRemainingTime((prev) => prev - 10)
         }, 10)
