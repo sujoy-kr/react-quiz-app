@@ -35,7 +35,6 @@ export default function Answers({
                         <button
                             onClick={() => onSelect(answer)}
                             className={cssClass}
-                            // This prop combined with the new CSS ensures the button looks and acts disabled
                             disabled={answerState !== ''}
                         >
                             {answer}

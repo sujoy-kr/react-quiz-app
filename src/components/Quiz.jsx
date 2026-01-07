@@ -24,13 +24,11 @@ export default function Quiz() {
         [handleSelectAnswer]
     )
 
-    // New function to reset the quiz
     function handleRestart() {
         setUserAnswers([])
     }
 
     if (quizIsComplete) {
-        // Pass the restart handler to Summary
         return <Summary userAnswers={userAnswers} onRestart={handleRestart} />
     }
 

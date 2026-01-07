@@ -51,7 +51,6 @@ export default function Summary({ userAnswers, onRestart }) {
                             <h3>{index + 1}</h3>
                             <p className='question'>{QUESTIONS[index].text}</p>
                             <p className={cssClass}>
-                                {/* Modified to show correct answer if skipped */}
                                 {answer ??
                                     `Skipped (Correct: ${correctAnswer})`}
                             </p>
